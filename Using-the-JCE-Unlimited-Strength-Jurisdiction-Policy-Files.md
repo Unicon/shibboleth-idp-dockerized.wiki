@@ -3,9 +3,9 @@ Both OpenJDK Zulu and Oracle Java require extra steps to enable the Unlimited St
 ### for OpenJDK Zulu
 
 ### Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files for Oracle
-> This set of instructions assumes that you are using the first method from [[Switching to the Oracle JVM]] to use the Oracle JVM.
+> This set of instructions assumes that you are using the first method from [[Switching to the Oracle JVM]] to use the Oracle JVM for running your container.
 
-To add the JCE Unlimited Strength Jurisdiction Policy Files to your image, add the following RUN command as a step in your `Dockerfile` after the RUN steps that switch to the Oracle JVM.
+To add the JCE Unlimited Strength Jurisdiction Policy Files to your image, add the following `RUN` command as a step in your `Dockerfile` after the `RUN` steps that switch to the Oracle JVM.
 
 ```
 RUN yum -y install unzip \
