@@ -1,6 +1,6 @@
 There are several ways to methods that can be used to use the Oracle JVM instead of the OpenJDK Zulu package.
 
-### Using Your Custom Image
+## Using Your Custom Image
 
 Assuming that you are already using a custom image to add in UI customizations, configs, what have you, it is trivial to swap out the OpenJDK Zulu by adding the following to your image's Dockerfile:
 
@@ -26,7 +26,7 @@ RUN java_version=8u71; \
 
 This removes the OpenJDK Zulu install, downloads the installation package, verifies its hash, unpacks it and links it appropriately.
 
-### Mount the JVM from the Docker Host
+## Mount the JVM from the Docker Host
 
 Another option is to download the Oracle JVM to the Docker Host and then mount this location as a container volume at start-up.
 
