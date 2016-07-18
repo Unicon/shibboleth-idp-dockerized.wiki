@@ -1,4 +1,4 @@
-There are several ways to methods that can be used to use the Oracle JVM instead of the OpenJDK Zulu package.
+There are several ways to methods that can be used to use the Oracle JVM instead of the OpenJDK Zulu package that ships with the image.
 
 ## Using Your Custom Image
 
