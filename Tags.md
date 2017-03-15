@@ -12,6 +12,8 @@
 ## Date based Tags
 - `3.3.1-20170315`
   - Initial 3.3.1 release
+- `3.2.1-20170315`
+  - Updated old logback.xml config
 - `3.3.0-20170303`
   - Upgraded Java to 8.0.121
   - Jetty to 9.3.16.v20170120
