@@ -3,7 +3,7 @@
 
 - latest
 - 3.3.1
-- 3.3.0
+- 3.3.0 - No longer maintained
 - 3.2.1 
 - 3.2.1 - No longer maintained
 - 3.1.2 - No longer maintained
