@@ -1,3 +1,16 @@
+
+## General Tags
+
+- latest
+- 3.3.1
+- 3.3.0
+- 3.2.1 
+- 3.2.1 - No longer maintained
+- 3.1.2 - No longer maintained
+
+
+## Date based Tags
+
 - 3.3.0-20170303:
   - Upgraded Java to 8.0.121
   - Jetty to 9.3.16.v20170120
