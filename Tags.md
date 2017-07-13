@@ -5,9 +5,7 @@
 - 3.3.1
 - 3.3.0 - No longer maintained
 - 3.2.1 - No longer maintained
-- 3.2.1 - No longer maintained
 - 3.1.2 - No longer maintained
-
 
 ## Date based Tags
 - `3.3.1-20170706` - Updated Jetty to 9.3.20, Java to 8.0.131 and adding a Java GC parameter was added to the Shib Wiki
