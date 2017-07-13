@@ -10,6 +10,7 @@
 
 
 ## Date based Tags
+- `3.3.1-20170706` - Updated Jetty to 9.3.20, Java to 8.0.131 and adding a Java GC parameter was added to the Shib Wiki
 - `3.3.1-20170315`
   - Initial 3.3.1 release
 - `3.2.1-20170315`
