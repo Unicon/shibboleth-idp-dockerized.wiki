@@ -8,6 +8,9 @@
 - 3.1.2 - No longer maintained
 
 ## Date based Tags
+- `3.3.2-20180323`
+  - Updated Jetty to 9.3.23
+  - Update Java to 8.0.163
 - `3.3.2-20171004`
   - Updated IdP to 3.3.2
   - Updated Jetty to 9.3.21
