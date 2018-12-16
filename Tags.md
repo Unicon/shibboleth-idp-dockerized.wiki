@@ -2,12 +2,20 @@
 ## General Tags
 
 - latest
+- 3.3.3 - No longer maintained
 - 3.3.2 - No longer maintained
 - 3.3.0 - No longer maintained
 - 3.2.1 - No longer maintained
 - 3.1.2 - No longer maintained
 
 ## Date based Tags
+
+- `3.4.1-20181216`
+  - Update IdP to 3.4.1
+- `3.4.0-20181216`
+  - Update IdP to 3.4.0
+  - Update Jetty to 9.3.25
+  - Update Java to 8.0.192
 - `3.3.2-20180323`
   - Updated Jetty to 9.3.23
   - Update Java to 8.0.163
