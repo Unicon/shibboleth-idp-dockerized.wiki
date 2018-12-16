@@ -18,7 +18,10 @@
   - Update IdP to 3.4.0
   - Update Jetty to 9.3.25
   - Update Java to 8.0.192
-- `3.3.2-20180323`
+  - Updated latest Jetty configs from the IdP install docs, primarily:
+     - updated logging
+     - added Clickjack mitigation
+  - `3.3.2-20180323`
   - Updated Jetty to 9.3.23
   - Update Java to 8.0.163
 - `3.3.2-20171004`
