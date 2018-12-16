@@ -2,6 +2,8 @@
 ## General Tags
 
 - latest
+- 3.4.1
+- 3.4.0 - No longer maintained
 - 3.3.3 - No longer maintained
 - 3.3.2 - No longer maintained
 - 3.3.0 - No longer maintained
