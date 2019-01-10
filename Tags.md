@@ -2,7 +2,9 @@
 ## General Tags
 
 - latest
-- 3.4.1
+- 3.4.3
+- 3.4.2 - No longer maintained
+- 3.4.1 - No longer maintained
 - 3.4.0 - No longer maintained
 - 3.3.3 - No longer maintained
 - 3.3.2 - No longer maintained
@@ -11,7 +13,13 @@
 - 3.1.2 - No longer maintained
 
 ## Date based Tags
-
+- `3.4.3-20190110`
+  - Update IdP to 3.4.3
+  - Build processes now uses multi-stage build
+- `3.4.2-20181219`
+  - Fixed new configuration init script
+- `3.4.2-20181218`
+  - Update IdP to 3.4.2
 - `3.4.1-20181216`
   - Update IdP to 3.4.1
 - `3.4.0-20181216`
